@@ -1,0 +1,11 @@
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.env
+.git/
+*.log
+.DS_Store
+.idea/
